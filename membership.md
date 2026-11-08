@@ -4,9 +4,7 @@ title: Membership
 permalink: /membership/
 ---
 
-**We run a local membership in Melbourne for Chelsea Supporters.**
-
-**Membership to our Official Melbourne Club for the 2026/27 runs from July 1st until mid-December.**
+**Membership to our Official Melbourne Club for the 2026/27 season will close on December 15th 2026.**
 
 We have had a club set up here, with a higher level of organisation, since 2013. 
 There are around 150 who buy the Melbourne membership each season and many have become good friends through meeting at club social functions and matchday events.
