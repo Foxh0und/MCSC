@@ -66,6 +66,10 @@ Some past photos of previous MCSC events and occasions.
 
 <br>
 
+![new scarf](/assets/photos/newscarf.jpeg)
+
+<br>
+
 ![membershipbadges.jpg](/assets/membershipbadges.jpg)
 <center><i>MCSC season badges since 2013</i></center>
 
