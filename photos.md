@@ -67,7 +67,7 @@ Some past photos of previous MCSC events and occasions.
 <br>
 
 ![new scarf](/assets/photos/newscarf.jpeg)
-
+<center> Some of our members with our new scarves!</center>
 <br>
 
 ![membershipbadges.jpg](/assets/membershipbadges.jpg)
