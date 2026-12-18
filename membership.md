@@ -4,7 +4,7 @@ title: Membership
 permalink: /membership/
 ---
 
-**Membership to our Official Melbourne Club for the 2026/27 season will close on December 15th 2026.**
+**Melbourne Membership is now closed for this season. July 2027 for next year**
 
 We have had a club set up here, with a higher level of organisation, since 2013. 
 There are around 150 who buy the Melbourne membership each season and many have become good friends through meeting at club social functions and matchday events.
@@ -30,7 +30,7 @@ A toiletries bag, a string backpack and a multi-device charging cable which acco
 Being a member will also earn you a discount on drinks at our two venues that we use to watch matches (CQ Bar and Exford Hotel), so ensure you keep the card with you if you venture to the city.
 CQ Bar offers discounts on non-matchdays too.
 
-If you are keen to buy a membership, please download [this word doc](/assets/2026.27MembershipformYOURNAMEv2.docx) and follow the instructions within, ensuring you email it to both club email addresses, as requested on the form. 
+<!-- If you are keen to buy a membership, please download [this word doc](/assets/2026.27MembershipformYOURNAMEv2.docx) and follow the instructions within, ensuring you email it to both club email addresses, as requested on the form.  -->
 
 If you’re unsure of what price to pay due to your address, or number of friends/family you’d like to have join with you, then send an email to [admin@melbournechelseafcinmelbourne](mailto:admin@chelseafcinmelbourne.com) and we can clarify for you.
 
